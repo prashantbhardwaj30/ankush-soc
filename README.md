@@ -30,6 +30,7 @@ All ingestion, correlation, scoring, internal IOC lookup, and audit logging run 
 
 - [docs/ankush-soc-spec.md](docs/ankush-soc-spec.md) — Complete six-section architecture, Indian BFSI attack landscape, 60-day shadow pilot specification, RBI/CERT-In/DPDP compliance mapping, 90-day Phase 0 / Phase 1 build roadmap, and one-page CISO pitch.
 - [skills/corporate-payment-anomaly-triage/SKILL.md](skills/corporate-payment-anomaly-triage/SKILL.md) — Standalone specification for the first bounded read-only triage skill (maker-checker, role-change, OTP-bypass, and new-beneficiary bursts).
+- [examples/synthetic-triage-case.md](examples/synthetic-triage-case.md) — SYNTHETIC worked example: input, deterministic decision, expected brief, escalation, and six-hour clock.
 
 ## Notices
 
