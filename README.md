@@ -1,5 +1,9 @@
 # ANKUSH-SOC
 
+![status: design specification — not implemented](https://img.shields.io/static/v1?label=status&message=design%20specification%20%E2%80%94%20not%20implemented&color=orange)
+
+**Status: design specification — not implemented.**
+
 Author: Prashant Bhardwaj
 
 **Status: Design and pitch specification — not implemented; no measured production results.**
