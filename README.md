@@ -1,6 +1,6 @@
 # ANKUSH-SOC
 
-![status: design specification — not implemented](https://img.shields.io/static/v1?label=status&message=design%20specification%20%E2%80%94%20not%20implemented&color=orange)
+![status: design specification — not implemented](https://img.shields.io/static/v1?label=status&message=design%20specification%20%E2%80%94%20not%20implemented&color=orange) [![CI](https://github.com/prashantbhardwaj30/ankush-soc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/prashantbhardwaj30/ankush-soc/actions/workflows/ci.yml)
 
 **Status: design specification — not implemented.**
 
